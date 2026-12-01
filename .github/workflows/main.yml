@@ -55,5 +55,5 @@ jobs:
 
       - uses: actions/upload-artifact@v4
         with:
-          name: Build Output
+          name: randomguy-utils 
           path: ${{ steps.build.outputs.build-output }}
